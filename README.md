@@ -18,44 +18,31 @@ Cada término está cuidadosamente redactado para ofrecer:
 - Explicaciones conceptuales profundas
 - Contexto técnico relevante
 - Enlaces a conceptos relacionados
-
-Ejemplos prácticos (incluyendo código en Python/PyTorch)
+- Ejemplos prácticos (incluyendo código en Python/PyTorch)
 
 ## 🎯 Objetivos
 
 📖 Crear un recurso definitivo en español sobre IA y redes neuronales
-
 🌍 Reducir la brecha de contenido técnico entre inglés y español
-
 🧩 Construir una base de conocimiento interconectada y navegable
-
 🧪 Incluir ejemplos prácticos para facilitar el aprendizaje aplicado
-
 🚀 Servir como base para estudiantes, desarrolladores y profesionales
 
-🧱 Estructura del Diccionario
+
+## 🧱 Estructura del Diccionario
 
 Cada entrada del diccionario sigue una estructura consistente:
 
-# Nombre del Término
-
-## Definición
-Descripción breve y precisa del concepto.
-
-## Explicación
-Desglose detallado del término con contexto técnico.
-
-## Ejemplo
-Explicación aplicada o analogía.
-
-## Código (PyTorch)
+Nombre del Término
+Definición (Descripción breve y precisa del concepto)
+Explicación (Desglose detallado del término con contexto técnico)
+Ejemplo (Explicación aplicada o analogía)
+Código (PyTorch)
 Ejemplo práctico en Python (cuando aplica).
+Conceptos Relacionados (Concepto A, Concepto B, Concepto C)
 
-## Conceptos Relacionados
-- Concepto A
-- Concepto B
-- Concepto C
-🗂️ Categorías Principales
+
+## 🗂️ Categorías Principales
 
 El diccionario está organizado en dominios conceptuales para facilitar la navegación:
 
