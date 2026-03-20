@@ -6,18 +6,18 @@ Un recurso abierto, estructurado y en crecimiento que define, explica y conecta 
 
 El Diccionario de Redes Neuronales es una iniciativa educativa y de referencia que tiene como objetivo construir el lexicón más completo en español sobre:
 
-Redes neuronales
-Aprendizaje automático (Machine Learning)
-Aprendizaje profundo (Deep Learning)
-Modelos generativos
-Alineación y seguridad en IA
+- Redes neuronales
+- Aprendizaje automático (Machine Learning)
+- Aprendizaje profundo (Deep Learning)
+- Modelos generativos
+- Alineación y seguridad en IA
 
 Cada término está cuidadosamente redactado para ofrecer:
 
-Definiciones claras y precisas
-Explicaciones conceptuales profundas
-Contexto técnico relevante
-Enlaces a conceptos relacionados
+- Definiciones claras y precisas
+- Explicaciones conceptuales profundas
+- Contexto técnico relevante
+- Enlaces a conceptos relacionados
 
 Ejemplos prácticos (incluyendo código en Python/PyTorch)
 
