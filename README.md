@@ -33,13 +33,13 @@ Cada término está cuidadosamente redactado para ofrecer:
 
 Cada entrada del diccionario sigue una estructura consistente:
 
-Nombre del Término
-Definición (Descripción breve y precisa del concepto)
-Explicación (Desglose detallado del término con contexto técnico)
-Ejemplo (Explicación aplicada o analogía)
-Código (PyTorch)
-Ejemplo práctico en Python (cuando aplica).
-Conceptos Relacionados (Concepto A, Concepto B, Concepto C)
+- Nombre del Término
+- Definición (Descripción breve y precisa del concepto)
+- Explicación (Desglose detallado del término con contexto técnico)
+- Ejemplo (Explicación aplicada o analogía)
+- Código (PyTorch)
+- Ejemplo práctico en Python (cuando aplica).
+- Conceptos Relacionados (Concepto A, Concepto B, Concepto C)
 
 
 ## 🗂️ Categorías Principales
