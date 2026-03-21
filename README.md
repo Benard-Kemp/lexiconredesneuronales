@@ -8,7 +8,7 @@ El Diccionario de Redes Neuronales es una iniciativa educativa y de referencia q
 
 - Redes neuronales
 - [Aprendizaje automático (Machine Learning)](https://lexiconredesneuronales.com/aprendizaje-automatico/)
-- Aprendizaje profundo (Deep Learning)
+- [Aprendizaje profundo (Deep Learning)](https://lexiconredesneuronales.com/aprendizaje-profundo/)
 - Modelos generativos
 - Alineación y seguridad en IA
 
